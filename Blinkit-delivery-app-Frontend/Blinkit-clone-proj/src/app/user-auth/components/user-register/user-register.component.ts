@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { FormBuilder, Validators } from '@angular/forms';
+import { UntypedFormBuilder, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { UserAuthService } from 'src/app/services/user-auth-service';
 import { UserHelperService } from 'src/app/services/user-helper.service';
@@ -26,7 +26,7 @@ export class UserRegisterComponent implements OnInit {
   registerError = '';
 
   constructor(
-    private fb:FormBuilder,
+    private fb:UntypedFormBuilder,
     private userAuthService:UserAuthService,
     private router:Router,
     private route:ActivatedRoute,

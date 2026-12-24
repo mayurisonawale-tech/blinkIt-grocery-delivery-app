@@ -1,5 +1,5 @@
 import { Component, OnInit, TemplateRef } from '@angular/core';
-import { FormBuilder, Validators } from '@angular/forms';
+import { UntypedFormBuilder, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { error } from 'console';
 import { BsModalService,BsModalRef } from 'ngx-bootstrap/modal';
@@ -35,7 +35,7 @@ categoryId: string | null=null;
 
   editProductId: string | null= null;
 
-  constructor(private fb:FormBuilder, private dataService:DataService,private adminService:AdminService,private route :ActivatedRoute,private modalService: BsModalService, private router:Router) { }
+  constructor(private fb:UntypedFormBuilder, private dataService:DataService,private adminService:AdminService,private route :ActivatedRoute,private modalService: BsModalService, private router:Router) { }
 
   ngOnInit(): void {
     this.categoryName = this.adminService.selectedCategory?.categoryName || null;
