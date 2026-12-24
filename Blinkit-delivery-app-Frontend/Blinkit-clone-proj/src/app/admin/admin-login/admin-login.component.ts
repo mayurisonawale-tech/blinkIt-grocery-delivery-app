@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { FormBuilder, Validators } from '@angular/forms';
+import { UntypedFormBuilder, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
 import { AdminService } from 'src/app/services/admin-service';
 import { DataService } from 'src/app/services/data-service';
@@ -15,7 +15,7 @@ loginForm= this.fb.group({
   password:['',[Validators.required]]
 })
 
-  constructor(private fb: FormBuilder, private dataService:DataService, private router: Router, private adminService: AdminService) { }
+  constructor(private fb: UntypedFormBuilder, private dataService:DataService, private router: Router, private adminService: AdminService) { }
 
   ngOnInit(): void {
   }

@@ -1,5 +1,5 @@
 import { Component, OnInit, TemplateRef } from '@angular/core';
-import { FormBuilder, Validators } from '@angular/forms';
+import { UntypedFormBuilder, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
 import { error } from 'console';
 import { BsModalService, BsModalRef } from 'ngx-bootstrap/modal';
@@ -32,7 +32,7 @@ categoryName:['',Validators.required],
 
 })
 
-  constructor(private fb:FormBuilder, private dataService:DataService, private modalService: BsModalService,private router: Router, private adminService: AdminService ) { }
+  constructor(private fb:UntypedFormBuilder, private dataService:DataService, private modalService: BsModalService,private router: Router, private adminService: AdminService ) { }
 
   ngOnInit(): void {
     this.loadCategories();
