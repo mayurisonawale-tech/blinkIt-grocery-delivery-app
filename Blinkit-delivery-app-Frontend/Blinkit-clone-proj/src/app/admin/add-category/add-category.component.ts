@@ -1,7 +1,6 @@
 import { Component, OnInit, TemplateRef } from '@angular/core';
 import { UntypedFormBuilder, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
-import { error } from 'console';
 import { BsModalService, BsModalRef } from 'ngx-bootstrap/modal';
 import { AdminService } from 'src/app/services/admin-service';
 import { DataService } from 'src/app/services/data-service';
