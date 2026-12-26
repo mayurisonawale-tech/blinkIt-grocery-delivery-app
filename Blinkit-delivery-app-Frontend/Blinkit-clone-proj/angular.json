@@ -75,10 +75,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "Blinkit-clone-proj:build:production"
+              "buildTarget": "Blinkit-clone-proj:build:production"
             },
             "development": {
-              "browserTarget": "Blinkit-clone-proj:build:development"
+              "buildTarget": "Blinkit-clone-proj:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -86,7 +86,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "Blinkit-clone-proj:build"
+            "buildTarget": "Blinkit-clone-proj:build"
           }
         },
         "test": {
