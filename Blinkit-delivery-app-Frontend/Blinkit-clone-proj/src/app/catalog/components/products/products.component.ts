@@ -5,7 +5,8 @@ import { CatalogHelperService } from 'src/app/services/catalog-helper.service';
 @Component({
   selector: 'app-products',
   templateUrl: './products.component.html',
-  styleUrls: ['./products.component.scss']
+  styleUrls: ['./products.component.scss'],
+  standalone: false
 })
 export class ProductsComponent implements OnInit {
 products: any[] = [];
