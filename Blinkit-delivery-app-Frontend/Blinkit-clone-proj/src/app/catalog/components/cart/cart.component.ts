@@ -4,7 +4,8 @@ import { CatalogDataService } from 'src/app/services/catalog-data.service';
 @Component({
   selector: 'app-cart',
   templateUrl: './cart.component.html',
-  styleUrls: ['./cart.component.scss']
+  styleUrls: ['./cart.component.scss'],
+  standalone: false
 })
 export class CartComponent implements OnInit {
 

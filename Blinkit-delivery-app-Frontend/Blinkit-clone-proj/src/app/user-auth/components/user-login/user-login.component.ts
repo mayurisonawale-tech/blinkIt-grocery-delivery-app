@@ -7,7 +7,8 @@ import { UserHelperService } from 'src/app/services/user-helper.service';
 @Component({
   selector: 'app-user-login',
   templateUrl: './user-login.component.html',
-  styleUrls: ['./user-login.component.scss']
+  styleUrls: ['./user-login.component.scss'],
+  standalone: false
 })
 export class UserLoginComponent implements OnInit {
 

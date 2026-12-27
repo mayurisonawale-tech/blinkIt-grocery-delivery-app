@@ -8,7 +8,8 @@ import { DataService } from 'src/app/services/data-service';
 @Component({
   selector: 'app-add-product',
   templateUrl: './add-product.component.html',
-  styleUrls: ['./add-product.component.scss']
+  styleUrls: ['./add-product.component.scss'],
+  standalone: false
 })
 export class AddProductComponent implements OnInit {
 addProductForm= this.fb.group({

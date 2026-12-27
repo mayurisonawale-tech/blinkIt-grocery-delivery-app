@@ -7,7 +7,8 @@ import { DataService } from 'src/app/services/data-service';
 @Component({
   selector: 'app-admin-login',
   templateUrl: './admin-login.component.html',
-  styleUrls: ['./admin-login.component.scss']
+  styleUrls: ['./admin-login.component.scss'],
+  standalone: false
 })
 export class AdminLoginComponent implements OnInit {
 loginForm= this.fb.group({
